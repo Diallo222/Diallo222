@@ -140,7 +140,7 @@ def ansi_shadow(rows, x0, y0, cw, lh, d=3):
                 hx, vy = (L if sx < 0 else Rr), (T if sy < 0 else B)
                 for k in (-1, 1):  # outer then inner line
                     paths.append(f"M{hx} {cy + k * sy * d}H{cx + k * sx * d}V{vy}")
-    return (f'<g fill="url(#g)">{"".join(rects)}</g>'
+    return (f'<g fill="url(#g)" shape-rendering="crispEdges">{"".join(rects)}</g>'  # no AA seams between rows
             f'<path d="{"".join(paths)}" fill="none" stroke="url(#g)" stroke-width="1.6"/>')
 
 

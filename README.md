@@ -188,13 +188,7 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
   <img src="https://streak-stats.demolab.com/?user=Diallo222&theme=dark&background=0D1117&ring=EC0484&fire=EC0484&currStreakLabel=9C9C9C&sideLabels=9C9C9C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true&count_private=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Diallo222&theme=dracula&no-bg=true&no-frame=true&column=4&margin-w=8&margin-h=8" alt="GitHub Trophies" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diallo222&bg_color=0d1117&color=8b949e&line=00bcd4&point=ec0484&area=true&hide_border=true&days=30" alt="Activity Graph" />
-</p>
 
 <br/>
 
