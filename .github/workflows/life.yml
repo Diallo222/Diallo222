@@ -22,7 +22,7 @@ jobs:
         run: |
           gh api graphql -f login="${{ github.repository_owner }}" -f query='
             query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar {
-              totalContributions weeks { contributionDays { contributionLevel weekday } } } } } }' > contrib.json
+              totalContributions weeks { contributionDays { contributionLevel weekday date contributionCount } } } } } }' > contrib.json
 
       - name: Seed Game of Life with it
         run: |

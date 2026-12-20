@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Diallo222/Diallo222/main/assets/header.svg" width="100%" alt="DIALLO in ANSI-shadow ASCII art over a running Conway's Game of Life" />
+<img src="https://raw.githubusercontent.com/Diallo222/Diallo222/life-output/life-contrib.svg" width="100%" alt="Almahady Diallo: contribution graph and stats, replayed as Conway's Game of Life" />
 
 <br/>
 
@@ -21,11 +21,6 @@ building interfaces that feel cinematic: react, mobile, and 3d on the web.
 
 diallo@digital:~$ ls focus/
 front-end/   react-native/   creative-dev/   webgl/   glsl/
-
-diallo@digital:~$ ./life --rule=B3/S23 --pattern=glider
-  .o.     o.o     ..o     o..
-  ..o     .oo     o.o     .oo     <- a glider. it never stops moving.
-  ooo     .o.     .oo     oo.        neither do i.
 ```
 
 <br/>
@@ -180,16 +175,7 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 ## `░▒▓ 06` github activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Diallo222/Diallo222/life-output/life-contrib.svg" width="100%" alt="My contribution graph used as the seed of Conway's Game of Life" />
-  <br/><sub>every green square is a day i shipped something — then conway's rules take over. regenerated daily.</sub>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=Diallo222&theme=dark&background=0D1117&ring=EC0484&fire=EC0484&currStreakLabel=9C9C9C&sideLabels=9C9C9C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true&count_private=true" alt="GitHub Streak" />
 </p>
 
-
-
 <br/>
-
-<img src="https://raw.githubusercontent.com/Diallo222/Diallo222/main/assets/gun.svg" width="100%" alt="Gosper glider gun firing gliders into an eater, rendered in ASCII" />
