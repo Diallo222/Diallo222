@@ -14,7 +14,7 @@
 
 ```console
 diallo@digital:~$ whoami
-almahady diallo — creative developer
+almahady diallo — software engineer
 
 diallo@digital:~$ cat mission.txt
 building interfaces that feel cinematic: react, mobile, and 3d on the web.

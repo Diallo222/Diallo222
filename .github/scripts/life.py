@@ -115,7 +115,7 @@ def contrib(src, path):
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" fill="{BG}" stroke="{BORDER}"/>
 <g font-family="{SANS}">
 <text x="48" y="74" font-size="34" font-weight="700" fill="{TEXT}">Almahady Diallo</text>
-<text x="48" y="104" font-size="16" fill="{GREY}">creative developer · react · three.js · glsl · react native</text>
+<text x="48" y="104" font-size="16" fill="{GREY}">software engineer · react · three.js · glsl · react native</text>
 <rect x="48" y="116" width="120" height="3" fill="url(#g)"/>
 <text x="{W - 48}" y="80" text-anchor="end" font-size="48" font-weight="800" fill="{GREEN}">{cal["totalContributions"]:,}</text>
 <text x="{W - 48}" y="104" text-anchor="end" font-size="15" fill="{GREY}">contributions in the last year</text>
