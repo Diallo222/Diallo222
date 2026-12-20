@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Diallo222/Diallo222/main/assets/header.svg" width="100%" alt="Almahady Diallo - Creative Developer" />
+<img src="https://raw.githubusercontent.com/Diallo222/Diallo222/main/assets/header.svg" width="100%" alt="DIALLO in ANSI-shadow ASCII art over a running Conway's Game of Life" />
 
 <br/>
 
@@ -10,12 +10,23 @@
 
 <br/>
 
-## `01` — About
+## `░▒▓ 01` about
 
-| | |
-|---|---|
-| **Lead** | Building interfaces that feel cinematic — React, mobile, and 3D on the web. |
-| **Focus** | Front-end · React Native · Creative dev |
+```console
+diallo@digital:~$ whoami
+almahady diallo — creative developer
+
+diallo@digital:~$ cat mission.txt
+building interfaces that feel cinematic: react, mobile, and 3d on the web.
+
+diallo@digital:~$ ls focus/
+front-end/   react-native/   creative-dev/   webgl/   glsl/
+
+diallo@digital:~$ ./life --rule=B3/S23 --pattern=glider
+  .o.     o.o     ..o     o..
+  ..o     .oo     o.o     .oo     <- a glider. it never stops moving.
+  ooo     .o.     .oo     oo.        neither do i.
+```
 
 <br/>
 
@@ -52,7 +63,7 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 
 ---
 
-## `02` — Currently Learning
+## `░▒▓ 02` currently learning
 
 <div align="center">
 
@@ -70,7 +81,7 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 
 ---
 
-## `03` — Stack
+## `░▒▓ 03` stack
 
 **Frontend**
 
@@ -128,12 +139,12 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 
 ---
 
-## `04` — Featured Work
+## `░▒▓ 04` featured work
 
 | Project | Live | Stack |
 |---------|------|-------|
 | [**Portfolio**](https://github.com/Diallo222/Portfolio) | [diallo.digital](https://diallo.digital) | React · R3F · GLSL |
-| [**Game of Life**](https://github.com/Diallo222/Game-Of-Life) | [demo](https://game-of-life-alpha-orpin.vercel.app/) | React · Canvas |
+| [**Game of Life**](https://github.com/Diallo222/Game-Of-Life) ✦ | [demo](https://game-of-life-alpha-orpin.vercel.app/) | React · Canvas |
 | [**Table Configurator**](https://github.com/Diallo222/Table-Configurator) | [demo](https://table-configurator-navy.vercel.app/) | React · Three.js |
 | [**RD-SIM**](https://github.com/Diallo222/rd-sim) | [demo](https://rd-sim.vercel.app/) | React · WebGL |
 | [**Nuxtify**](https://github.com/Diallo222/Nuxtify) | [demo](https://nuxtify-sigma.vercel.app/) | Nuxt · Vue |
@@ -143,7 +154,7 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 
 ---
 
-## `05` — Connect
+## `░▒▓ 05` connect
 
 <div align="center">
 
@@ -166,7 +177,12 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 
 ---
 
-## `06` — GitHub Activity
+## `░▒▓ 06` github activity
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Diallo222/Diallo222/life-output/life-contrib.svg" width="100%" alt="My contribution graph used as the seed of Conway's Game of Life" />
+  <br/><sub>every green square is a day i shipped something — then conway's rules take over. regenerated daily.</sub>
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Diallo222&theme=dark&background=0D1117&ring=EC0484&fire=EC0484&currStreakLabel=9C9C9C&sideLabels=9C9C9C&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&hide_border=true&count_private=true" alt="GitHub Streak" />
@@ -182,3 +198,4 @@ Three.js scenes, shaders, and scroll-driven stories — the line between design 
 
 <br/>
 
+<img src="https://raw.githubusercontent.com/Diallo222/Diallo222/main/assets/gun.svg" width="100%" alt="Gosper glider gun firing gliders into an eater, rendered in ASCII" />
